@@ -14,7 +14,7 @@
                 mask:255.255.255.0<br>
 
             Please refer to the access method SDK
-            [connectRobot AppMode.LOCAL_APP](../../AXRobot/ConnectRobots/AXRobot-connectRobot/#__tabbed_1_2)
+            [connectRobot AppMode.LOCAL_APP](../3.%20Single%20Robot%20Scenario/1\)%20Connect%20Robots/AXRobot-connectRobot.md#__tabbed_1_2)
 
     === "wifi connection-AP mode"
         <a name="wifi_ap"></a>
@@ -29,7 +29,7 @@
 
             Access method
 
-            - SDK please refer to [connectRobot AppMode.LAN_APP](../../AXRobot/ConnectRobots/AXRobot-connectRobot/#__tabbed_1_3)
+            - SDK please refer to [connectRobot AppMode.LAN_APP](../3.%20Single%20Robot%20Scenario/1\)%20Connect%20Robots/AXRobot-connectRobot.md#__tabbed_1_3)
             - RESTAPI accessed via 192.168.12.1
 
 

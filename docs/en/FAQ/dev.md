@@ -24,5 +24,5 @@ graph
     Subnet Mask: 255.255.255.0<br>
 
     For SDK access, please refer to
-    [connectRobot AppMode.LOCAL_APP](../../AXRobot/ConnectRobots/AXRobot-connectRobot/#__tabbed_1_2)
+    [connectRobot AppMode.LOCAL_APP](../3.%20Single%20Robot%20Scenario/1\)%20Connect%20Robots/AXRobot-connectRobot.md#__tabbed_1_2)
 ---

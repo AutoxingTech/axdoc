@@ -5,7 +5,7 @@
 
 | 名称        | 类型                            | 说明          |
 | ----------- | ------------------------------- |-------------|
-| `StateInfo` |  [OnRobotListner](../../Define/Define-OnRobotListener)  | Robot status |
+| `StateInfo` |  [OnRobotListner](../8.%20Data%20Definitions/Define-OnRobotListener.md)  | Robot status |
 
 
 ### 示例
