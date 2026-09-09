@@ -14,7 +14,7 @@ Waiting for interactive action parameters
 {
   "type": ActionType.InterAction,
   "data": {
-    "pauseTime": 20
+    "pauseTime": 20 // -1: Waiting for interaction, always waiting for <br/> 0:leaving immediately <br/>  If no parameters are passed, it defaults to using the locomotive configuration   <br/>  If parameters are passed, it enters a countdown."
   }
 }
 ```

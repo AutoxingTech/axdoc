@@ -14,7 +14,7 @@
 {
   "type": ActionType.InterAction,
   "data": {
-    "pauseTime": 20
+    "pauseTime": 20 // -1 等待交互一直等待   0 立马就走  不传参数为默认走机车配置     传参数就是倒计时
   }
 }
 ```
