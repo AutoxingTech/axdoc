@@ -12,25 +12,23 @@ const axRobot = new AXRobot("<appId>", "<appSecret>", AppMode.WAN_APP);
 // Initialize the AXRobot instance
 const successed = await axRobot.init();
 if (successed) {
-   try {
-     // connect to the specified robot
-     const res = await axRobot.connectRobot({
-       robotId: "<robotId>"
-     });
-     console.log("connect success: " + res.robotId);
-     // do something with robot
-   } catch(err) {
-     console.log(err.errText)
-   }
+   // initialization successful
 } else {
    // initialization failed
 }
 
 ```
 
-> * **appId** - the application ID, which can be applied to relevant operators
-> * **appSecret** - data request key, which can be provided to relevant operators
-> * **AppMode** - [AppMode](../8.%20Data%20Definitions/Define-AppMode.md)
+### Parameter Description
+
+| Name     | Type     | Description     |
+| -------- | -------- | -------- |
+| `appId` | string   | the application ID, which can be applied to relevant operators |
+| `appSecret` | string   | data request key, which can be provided to relevant operators |
+| [`AppMode`](../8.%20Data%20Definitions/Define-AppMode.md) | string   | AppMode |
+| `serverUrl` | string   | Optional <br> If not provided, the service defaults to the China server endpoint<br> serverUrl: <br>China server endpoint: "https://api.autoxing.com/"<br>Global server endpoint: "https://apiglobal.autoxing.com/"<br> |
+| `websocketUrl` | string   | Optional <br> If not provided, the service defaults to the China server endpoint<br>websocketUrl:<br>China server endpoint: "wss://service.autoxing.com/"<br>Global server endpoint: "wss://serviceglobal.autoxing.com/" |
+
+[Example](https://service.autoxing.com/sdk/v1.0/example/#/)
 
 
-[example](https://service.autoxing.com/sdk/v1.0/example/#/)
