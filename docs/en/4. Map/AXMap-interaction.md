@@ -1,6 +1,6 @@
 # Map Interaction
 
-## `setAreaMap(areaId) -> {void}`
+## `setAreaMap(areaId, size) -> {void}`
 
 Set area map
 
@@ -9,6 +9,7 @@ Set area map
 | Name | Data Type | Description |
 | -------- | -------- | ------------ |
 | `areaId` | string | Map area ID |
+| `size` | number | 1080 |
 
 ### Return Value
 
@@ -18,7 +19,7 @@ none
 
 ```javascript
 ...
-axMap.setAreaMap("<areaId>");
+axMap.setAreaMap("<areaId>", <size>);
 ...
 ```
 

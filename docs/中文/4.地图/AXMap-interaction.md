@@ -1,6 +1,6 @@
 # 地图交互
 
-## `setAreaMap(areaId) -> {void}`
+## `setAreaMap(areaId, size) -> {void}`
 
 设置区域地图
 
@@ -9,6 +9,7 @@
 | 名称     | 数据类型 | 说明         |
 | -------- | -------- | ------------ |
 | `areaId` | string   | 地图区域标识 |
+| `size` | number | 1080, 不传就是原图 |
 
 ### 返回值
 
@@ -18,7 +19,7 @@
 
 ```typescript
 ...
-axMap.setAreaMap("<areaId>");
+axMap.setAreaMap("<areaId>"， <size>);
 ...
 ```
 
